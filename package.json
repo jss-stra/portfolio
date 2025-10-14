@@ -1,0 +1,13 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Automation scripts for Cars24 Humm dashboard setup.",
+  "type": "module",
+  "scripts": {
+    "setup:humm": "node scripts/humm-dashboard-setup.js"
+  },
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.0",
+    "googleapis": "^131.0.0"
+  }
+}
